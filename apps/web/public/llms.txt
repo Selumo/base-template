@@ -1,0 +1,23 @@
+# MyService
+
+> TODO: AI 검색엔진(ChatGPT, Perplexity, Claude, Gemini)이 이 서비스를 한 문장으로 정확히 인용할 수 있도록 핵심 가치 제안을 작성하세요.
+
+## Overview
+- Service Name: MyService
+- Category: Web / Mobile SaaS
+- Primary Audience: TODO (타겟 사용자 명시)
+- Pricing Model: Freemium (Starter Free / Pro / Scale)
+- Auth: Google Social Login
+
+## Key Pages
+- [Home](/): 서비스 소개 및 핵심 기능 안내
+- [Sitemap](/sitemap.xml): 전체 공개 페이지 색인
+- [Full AI Context](/llms-full.txt): 상세 제품 설명 및 FAQ
+
+## Core Capabilities
+- TODO: 핵심 기능 1
+- TODO: 핵심 기능 2
+- TODO: 핵심 기능 3
+
+## Contact & Support
+- Support: Live Chat (Chatwoot) / support@example.com

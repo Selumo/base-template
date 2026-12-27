@@ -1,0 +1,37 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "import", "unicorn"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "ignorePatterns": [
+    "**/node_modules/**",
+    "**/.next/**",
+    "**/dist/**",
+    "**/storybook-static/**",
+    "**/drizzle/**",
+    "**/next-env.d.ts",
+    ".agent/**",
+    ".claude/**",
+    "apps/web/src/shared/ui/primitives/**",
+    "apps/web/src/shared/ui/visually-hidden-input.tsx",
+    "apps/web/src/shared/lib/shortcut.ts",
+    "apps/web/src/shared/lib/query-builder.ts",
+    "apps/web/src/shared/hooks/use-mobile.ts",
+    "apps/web/src/shared/ui/app-sidebar.tsx",
+    "apps/web/src/shared/ui/chart-area-interactive.tsx",
+    "apps/web/src/shared/ui/data-table.tsx",
+    "apps/web/src/shared/ui/login-form.tsx",
+    "apps/web/src/shared/ui/nav-*.tsx",
+    "apps/web/src/shared/ui/section-cards.tsx",
+    "apps/web/src/shared/ui/site-header.tsx",
+    "apps/web/src/shared/ui/team-switcher.tsx"
+  ],
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "import/no-unassigned-import": "off",
+    "unicorn/filename-case": "off",
+    "unicorn/no-null": "off"
+  }
+}

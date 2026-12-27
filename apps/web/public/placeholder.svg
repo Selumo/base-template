@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="50%" stop-color="#27272a" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect width="800" height="1000" fill="url(#grid)" />
+  <rect width="800" height="1000" fill="url(#glow1)" />
+  <rect width="800" height="1000" fill="url(#glow2)" />
+  <g transform="translate(400 460)">
+    <circle r="140" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" />
+    <circle r="92" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+    <rect x="-42" y="-42" width="84" height="84" rx="22" fill="rgba(255,255,255,0.92)" />
+    <path d="M-12 -4 L0 -18 L12 -4 L0 18 Z" fill="#18181b" />
+  </g>
+  <text x="400" y="660" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.02em">
+    Service Base Template
+  </text>
+  <text x="400" y="700" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="system-ui, -apple-system, sans-serif" font-size="16">
+    Replace /public/placeholder.svg with your brand visual
+  </text>
+</svg>

@@ -1,0 +1,38 @@
+/* ==========================================================================
+   Multi-Font Presets (8종)
+   data-font="pretendard | wanted-sans | suit | noto-sans-kr | ibm-plex-sans-kr | nanum-myeongjo | gmarket-sans | jetbrains-mono"
+   ========================================================================== */
+
+:root,
+[data-font="pretendard"] {
+  --font-active:
+    "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+[data-font="wanted-sans"] {
+  --font-active: "Wanted Sans Variable", "Wanted Sans", "Pretendard", sans-serif;
+}
+
+[data-font="suit"] {
+  --font-active: "SUIT Variable", "SUIT", "Pretendard", sans-serif;
+}
+
+[data-font="noto-sans-kr"] {
+  --font-active: "Noto Sans KR", "Pretendard", sans-serif;
+}
+
+[data-font="ibm-plex-sans-kr"] {
+  --font-active: "IBM Plex Sans KR", "Pretendard", sans-serif;
+}
+
+[data-font="nanum-myeongjo"] {
+  --font-active: "Nanum Myeongjo", Georgia, serif;
+}
+
+[data-font="gmarket-sans"] {
+  --font-active: "GmarketSansMedium", "Pretendard", sans-serif;
+}
+
+[data-font="jetbrains-mono"] {
+  --font-active: "JetBrains Mono", "Pretendard", monospace;
+}

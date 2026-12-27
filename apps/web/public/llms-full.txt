@@ -1,0 +1,16 @@
+# MyService — Full Context for LLMs (GEO / AEO)
+
+> TODO: AI 답변 엔진이 질문에 정확히 답변할 수 있도록 제품 상세 설명, 비교 포인트, 자주 묻는 질문(FAQ)을 구조화해 두세요.
+
+## What is MyService?
+MyService는 TODO(서비스 핵심 설명)를 제공하는 플랫폼입니다.
+
+## Frequently Asked Questions (AEO)
+### Q. 이 서비스는 어떤 문제를 해결하나요?
+A. 반복적인 초기 셋업 없이 아이디어를 빠르게 검증하고 프로덕션으로 출시할 수 있게 도와줍니다.
+
+### Q. 로그인은 어떻게 하나요?
+A. Google 계정 소셜 로그인을 통해 별도 회원가입 절차 없이 3초 만에 시작할 수 있습니다.
+
+### Q. 무료로 시작할 수 있나요?
+A. 네, Starter 플랜으로 무료로 시작하고 필요할 때 Pro 또는 Scale 플랜으로 업그레이드할 수 있습니다.

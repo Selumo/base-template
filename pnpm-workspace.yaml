@@ -1,0 +1,10 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+allowBuilds:
+  esbuild: true
+  "@tailwindcss/oxide": true
+
+overrides:
+  postcss: ">=8.5.18"
